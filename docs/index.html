@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moss — A little life on your Mac</title>
+<meta name="description" content="Dress your own Mac companion, park files between windows, and grow a flower while you focus. Free, offline desktop pet for Apple silicon.">
+<meta property="og:image" content="https://yueeli.github.io/MacPet/hello.jpg"><meta property="og:title" content="Moss — A little life on your Mac">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav class="wrap"><a class="brand" href="#"><img src="icon.png" alt="">Moss</a>
+<div><a href="#style" data-z="换装">Dress up</a><a href="#tools" data-z="小帮手">Tools</a><a href="#guide" data-z="指南">Guide</a><a href="https://github.com/YueeLi/MacPet">GitHub ↗</a><a id="lang" href="?lang=zh">简体中文</a></div></nav>
+<header class="wrap pair">
+<div><h1 data-z="住在 Mac 上的<br><em>小毛怪。</em>">A little life<br>on your <em>Mac.</em></h1>
+<p data-z="给它挑身搭配，看它自己找乐子。切换窗口时帮你拿文件，快开会时提醒你，专注时陪你种朵花。">Dress Moss your way. It plays on its own, holds files between windows and gives you a nudge before your next meeting.</p>
+<div class="row"><a class="primary" href="https://github.com/YueeLi/MacPet/releases/download/v0.2.0/Moss-0.2.0-arm64.dmg" data-z="下载 Mac 版 ↓">Download for Mac ↓</a><button class="film" data-z="▶  看短片 · 1:04">▶  Watch film · 1:04</button></div>
+<small data-z="免费预览版 · Apple 芯片 · macOS 13 及以上">Free preview · Apple silicon · macOS 13+</small>
+<a class="note" href="#install" data-z="如何安装 Moss？">How do I install Moss?</a></div>
+<figure><button id="pet" aria-label="Pet Moss"><img src="eyes/3-2.jpg" width="620" height="620" alt="Moss"><video muted playsinline preload="none" src="clips/hello.mp4"></video></button><figcaption data-z="移动鼠标，或点点 Moss">Move your pointer or tap Moss</figcaption></figure>
+</header>
+<dialog aria-label="Moss"><button id="close" aria-label="Close">×</button><video playsinline controls preload="none"></video></dialog>
+<main>
+<section id="style"><div class="wrap pair">
+<div><div class="cap" data-z="01　·　你的专属搭配">01　/　Wardrobe</div>
+<h2 data-z="你会选哪一只？">Make it yours.</h2>
+<p data-z="400 种搭配，先在这里试试。喜欢哪一套，进应用右击「换装」就能搭出来。">Try 400 combinations here. To recreate a look in the app, right-click Moss and open Style.</p>
+<div id="choices"></div></div>
+<figure><img id="look" width="480" height="480" alt="Moss" src="styles/2111.jpg"><div class="row"><button id="roll" class="outline" data-z="⤨  随机搭配">⤨  Surprise me</button><button id="share" data-z="复制搭配链接">Copy look link</button></div></figure>
+</div></section>
+<section class="wrap pair" id="tools">
+<figure><video playsinline muted loop controls preload="none" src="clips/shelf.mp4"></video><figcaption data-z="模拟桌面演示">Simulated desktop</figcaption></figure>
+<div><div id="timer" class="cap" data-z="02　·　日常小帮手">02　/　Everyday help</div><h2 data-z="腾出手来。">Need a hand?</h2>
+<div id="tabs"></div></div>
+</section>
+<section id="life"><div class="wrap"><div class="cap" data-z="03　·　它的小日子">03　/　Off the clock</div>
+<h2 data-z="你忙你的，它玩它的。">A life of its own.</h2>
+<p data-z="没人陪它玩时，Moss 偶尔追泡泡、出去寻宝。你离开一会儿，它会趴下睡着，等你回来偷偷看一眼。">Leave Moss to its own devices. It might chase a bubble, find a treasure or take a nap until you come back.</p>
+<div class="stories"></div>
+<button class="film outline" data-z="▶  看完整短片">▶  See the whole story</button></div></section>
+<section class="wrap" id="guide"><h2 data-z="初次使用 Moss">Getting started</h2>
+<details id="install" open><summary data-z="怎么安装 Moss？">How do I install Moss?</summary><p data-z="打开下载的 DMG，把 Moss 拖进「应用程序」，再从那里打开它。看到小毛怪后，试着在它头顶来回移动鼠标。">Open the downloaded DMG, drag Moss into Applications, then open it from there. Once Moss appears on your desktop, try moving your pointer back and forth over its head.</p></details>
+<details><summary data-z="我的 Mac 能用吗？需要付费吗？">Will it run on my Mac? Is it free?</summary><p data-z="预览版可以免费下载，适用于搭载 Apple 芯片、运行 macOS 13 或更新系统的 Mac。">The preview is free. You’ll need a Mac with Apple silicon running macOS 13 or later.</p></details>
+<details><summary data-z="怎么和它玩、给它换装？">How do I play with Moss or change its look?</summary><p data-z="右击 Moss，进入「互动」，把鼠标停在动作上就能看到玩法。选「换装」试试挑染、帽子和眼镜，喜欢的搭配会自动保存。">Right-click Moss and choose Play. Hover over a trick to see how to try it. Choose Style to mix fur highlights, hats and glasses. Moss remembers your outfit.</p></details>
+<details><summary data-z="挡住窗口了怎么办？">What if Moss gets in the way?</summary><p data-z="把 Moss 拖到屏幕边上就好。点菜单栏的小芽图标，还可以调整大小、开启安静模式，或暂时隐藏它。">Drag Moss to the edge of your screen. Click the sprout in the menu bar to resize Moss, turn on Quiet Mode or hide it for a while.</p></details>
+<details><summary data-z="交给 Moss 的文件会怎样？">What happens to files I give Moss?</summary><p data-z="Moss 只记住文件的位置，不会另存一份。退出应用后，临时列表会清空，原文件还在原处。">Moss remembers where your files are without making extra copies. Quitting clears the list and leaves the originals where they are.</p></details>
+<details><summary data-z="需要账号或联网吗？">Do I need an account or internet access?</summary><p data-z="不用。Moss 可以离线使用，搭配和提醒保存在你的 Mac 上。它会根据鼠标位置转动眼睛，根据电脑空闲时间打盹，不记录你输入的内容。">No. Moss works offline and keeps outfits and reminders on your Mac. It uses pointer position to follow your cursor and idle time to decide when to nap. It doesn’t record what you type.</p><a href="https://github.com/YueeLi/MacPet/blob/main/PRIVACY.md" data-z="查看隐私说明 ↗">Read about privacy ↗</a></details>
+<details><summary data-z="怎么切换语言？">How do I change the language?</summary><p data-z="点菜单栏的小芽图标，选择「Moss 选项」→「语言」，可以选简体中文、英文或跟随系统。">Click the sprout in the menu bar, then choose Moss options → Language. Pick English, Simplified Chinese or your system default.</p></details>
+<div class="row bottom"></div></section></main><footer><a href="https://github.com/YueeLi" data-z="YueeLi 制作 ↗">Made by YueeLi ↗</a><a href="https://github.com/YueeLi/MacPet" data-z="前往 GitHub ↗">More on GitHub ↗</a><a href="https://github.com/YueeLi/MacPet/issues/new/choose" data-z="反馈问题 ↗">Report an issue ↗</a></footer>
+<script src="site.js"></script></body></html>
