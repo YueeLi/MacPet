@@ -6,9 +6,9 @@
 
 给它挑一身搭配，看它自己去玩。切换窗口时，Moss 帮你拿文件。快开会时，它来叫你。专注一会儿，还能在头顶种出一朵花。
 
-[**下载 Mac 版 ↓**](https://github.com/YueeLi/MacPet/releases/download/v0.2.0/Moss-0.2.0-arm64.dmg) · [互动演示](https://yueeli.github.io/MacPet/?lang=zh) · [观看短片 · 1:04](https://yueeli.github.io/MacPet/?lang=zh#film) · [初次使用](#初次使用)
+[**下载 Mac 版 ↓**](https://github.com/YueeLi/MacPet/releases/download/v0.2.1/Moss-0.2.1-arm64.dmg) · [互动演示](https://yueeli.github.io/MacPet/?lang=zh) · [观看短片 · 1:04](https://yueeli.github.io/MacPet/?lang=zh#film) · [初次使用](#初次使用)
 
-免费预览版 0.2.0 · Apple 芯片 · macOS 13 及以上 · 中英文界面
+免费预览版 0.2.1 · Apple 芯片 · macOS 13 及以上 · 中英文界面
 
 | 给它换个造型 | 跨窗口拿文件 | 专注时种一朵花 |
 | :---: | :---: | :---: |
@@ -79,7 +79,7 @@ https://github.com/user-attachments/assets/0f819fc3-8944-44af-98b3-a3a8eb380c43
 
 ## 初次使用
 
-1. 打开下载的 [DMG](https://github.com/YueeLi/MacPet/releases/download/v0.2.0/Moss-0.2.0-arm64.dmg)，把 **Moss** 拖入「应用程序」，再从那里打开。
+1. 打开下载的 [DMG](https://github.com/YueeLi/MacPet/releases/download/v0.2.1/Moss-0.2.1-arm64.dmg)，把 **Moss** 拖入「应用程序」，再从那里打开。
 2. 把 Moss 拖到桌面上喜欢的位置。右击它，选「互动」，把鼠标停在动作上就能看到玩法。
 3. 点菜单栏的小芽图标，可以调整大小、开启安静模式或暂时隐藏 Moss。切换语言请选「Moss 选项」→「语言」。
 

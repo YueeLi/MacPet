@@ -6,9 +6,9 @@ English · [简体中文](README.zh-CN.md)
 
 Dress Moss your way and let it explore your desktop. Drop files on it while you switch windows, get a nudge before your next meeting, or grow a flower as you focus.
 
-[**Download for Mac ↓**](https://github.com/YueeLi/MacPet/releases/download/v0.2.0/Moss-0.2.0-arm64.dmg) · [Interactive demo](https://yueeli.github.io/MacPet/) · [Watch the film · 1:04](https://yueeli.github.io/MacPet/#film) · [Get started](#get-started)
+[**Download for Mac ↓**](https://github.com/YueeLi/MacPet/releases/download/v0.2.1/Moss-0.2.1-arm64.dmg) · [Interactive demo](https://yueeli.github.io/MacPet/) · [Watch the film · 1:04](https://yueeli.github.io/MacPet/#film) · [Get started](#get-started)
 
-Free preview 0.2.0 · Apple silicon · macOS 13+ · English and Simplified Chinese
+Free preview 0.2.1 · Apple silicon · macOS 13+ · English and Simplified Chinese
 
 | Dress it up | Carry files between windows | Grow a focus flower |
 | :---: | :---: | :---: |
@@ -79,7 +79,7 @@ Right-click Moss and choose **Style**. Try a few bright streaks of fur, a beret 
 
 ## Get started
 
-1. Open the downloaded [DMG](https://github.com/YueeLi/MacPet/releases/download/v0.2.0/Moss-0.2.0-arm64.dmg), drag **Moss** into **Applications**, then open it from there.
+1. Open the downloaded [DMG](https://github.com/YueeLi/MacPet/releases/download/v0.2.1/Moss-0.2.1-arm64.dmg), drag **Moss** into **Applications**, then open it from there.
 2. Drag Moss to a spot you like. Right-click and choose **Play**, then hover over a trick to learn the gesture.
 3. Click the sprout in the menu bar to resize Moss, turn on Quiet Mode or hide it for a while. To change languages, choose **Moss options → Language**.
 

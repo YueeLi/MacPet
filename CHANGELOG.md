@@ -1,3 +1,9 @@
+# Moss 0.2.1
+
+Moss now peeks over the edge of a warm apricot app icon, paws first. The new icon also appears on the website.
+
+Moss 换上了新图标。小爪搭在暖杏色的边缘，歪着头悄悄看你。官网也同步换新。
+
 # Moss 0.2.0
 
 - English and Simplified Chinese across the desktop app, including live language selection, help and release links.
